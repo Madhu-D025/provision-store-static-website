@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="FreshMart Provision Store – Fresh groceries, daily essentials and pantry staples delivered to your door. Shop the freshest products at the best prices." />
+  <meta name="keywords" content="provision store, groceries, fresh produce, pantry essentials, online grocery" />
+  <meta name="author" content="FreshMart" />
+  <meta property="og:title" content="FreshMart – Your Neighbourhood Provision Store" />
+  <meta property="og:description" content="Fresh groceries, daily essentials and pantry staples at the best prices." />
+  <meta property="og:type" content="website" />
+  <title>FreshMart – Your Neighbourhood Provision Store</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+  <!-- Bootstrap 5 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header>
+    <nav class="navbar navbar-expand-lg sticky-top" id="mainNav" role="navigation" aria-label="Main navigation">
+      <div class="container">
+        <!-- Logo -->
+        <a class="navbar-brand" href="index.html" aria-label="FreshMart Home">
+          <span class="brand-icon" aria-hidden="true"><i class="bi bi-basket2-fill"></i></span>
+          <span class="brand-text">Fresh<span class="brand-accent">Mart</span></span>
+        </a>
+
+        <!-- Mobile Toggle -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+          aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="toggler-icon"><i class="bi bi-list"></i></span>
+        </button>
+
+        <!-- Nav Links -->
+        <div class="collapse navbar-collapse" id="navbarContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+            <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+            <li class="nav-item"><a class="nav-link" href="offers.html">Offers</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <a href="products.html" class="btn btn-primary-custom ms-lg-4" aria-label="Shop Now">
+            <i class="bi bi-cart3" aria-hidden="true"></i> Shop Now
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero-section" aria-labelledby="heroHeading">
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-particles" aria-hidden="true"></div>
+    <div class="container hero-content">
+      <div class="row align-items-center min-vh-hero">
+        <div class="col-lg-7 col-xl-6">
+          <p class="hero-tag animate-fade-up">🌿 Fresh. Local. Trusted.</p>
+          <h1 class="hero-title animate-fade-up" id="heroHeading">
+            Your Daily<br /><span class="hero-accent">Essentials</span><br />At Your Door
+          </h1>
+          <p class="hero-subtitle animate-fade-up">
+            Premium quality groceries, fresh produce &amp; pantry staples — curated for families who care about quality and value.
+          </p>
+          <div class="hero-actions animate-fade-up">
+            <a href="products.html" class="btn btn-primary-custom btn-lg">
+              <i class="bi bi-bag-heart" aria-hidden="true"></i> Explore Products
+            </a>
+            <a href="offers.html" class="btn btn-outline-custom btn-lg ms-3">
+              <i class="bi bi-tag" aria-hidden="true"></i> Today's Deals
+            </a>
+          </div>
+          <div class="hero-stats animate-fade-up" aria-label="Store statistics">
+            <div class="stat-item">
+              <span class="stat-num">500+</span>
+              <span class="stat-label">Products</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="stat-num">12K+</span>
+              <span class="stat-label">Customers</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="stat-num">10yr</span>
+              <span class="stat-label">Experience</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Scroll indicator -->
+    <a href="#categories" class="scroll-indicator" aria-label="Scroll to categories">
+      <i class="bi bi-chevron-down" aria-hidden="true"></i>
+    </a>
+  </section>
+
+  <!-- ========== FEATURED CATEGORIES ========== -->
+  <section class="section-pad bg-light-custom" id="categories" aria-labelledby="catHeading">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">Browse By</span>
+        <h2 class="section-title" id="catHeading">Featured Categories</h2>
+        <p class="section-subtitle">Everything your household needs, organized neatly for you.</p>
+      </div>
+      <div class="row g-4 mt-2">
+
+        <!-- Category Card -->
+        <div class="col-6 col-md-3">
+          <a href="products.html?category=fruits" class="category-card" aria-label="Shop Fruits & Vegetables">
+            <div class="cat-icon-wrap" aria-hidden="true">
+              <i class="bi bi-apple"></i>
+            </div>
+            <h3 class="cat-title">Fruits &amp; Veggies</h3>
+            <p class="cat-count">85+ items</p>
+            <span class="cat-arrow"><i class="bi bi-arrow-right"></i></span>
+          </a>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <a href="products.html?category=dairy" class="category-card" aria-label="Shop Dairy & Eggs">
+            <div class="cat-icon-wrap" aria-hidden="true">
+              <i class="bi bi-cup-straw"></i>
+            </div>
+            <h3 class="cat-title">Dairy &amp; Eggs</h3>
+            <p class="cat-count">40+ items</p>
+            <span class="cat-arrow"><i class="bi bi-arrow-right"></i></span>
+          </a>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <a href="products.html?category=grains" class="category-card" aria-label="Shop Grains & Pulses">
+            <div class="cat-icon-wrap" aria-hidden="true">
+              <i class="bi bi-box-seam"></i>
+            </div>
+            <h3 class="cat-title">Grains &amp; Pulses</h3>
+            <p class="cat-count">60+ items</p>
+            <span class="cat-arrow"><i class="bi bi-arrow-right"></i></span>
+          </a>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <a href="products.html?category=spices" class="category-card" aria-label="Shop Spices & Condiments">
+            <div class="cat-icon-wrap" aria-hidden="true">
+              <i class="bi bi-stars"></i>
+            </div>
+            <h3 class="cat-title">Spices &amp; Sauces</h3>
+            <p class="cat-count">70+ items</p>
+            <span class="cat-arrow"><i class="bi bi-arrow-right"></i></span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURED PRODUCTS ========== -->
+  <section class="section-pad" id="products" aria-labelledby="prodHeading">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">Hand-Picked</span>
+        <h2 class="section-title" id="prodHeading">Featured Products</h2>
+        <p class="section-subtitle">Top picks loved by our community this week.</p>
+      </div>
+      <div class="row g-4 mt-2">
+
+        <!-- Product Card -->
+        <div class="col-6 col-lg-3">
+          <article class="product-card" aria-label="Basmati Rice">
+            <div class="product-badge">Best Seller</div>
+            <div class="product-img-wrap">
+              <div class="product-img-placeholder" aria-hidden="true"><i class="bi bi-box2-heart"></i></div>
+            </div>
+            <div class="product-body">
+              <span class="product-category">Grains</span>
+              <h3 class="product-name">Premium Basmati Rice</h3>
+              <div class="product-rating" aria-label="4.8 out of 5 stars">
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-half" aria-hidden="true"></i>
+                <span>(4.8)</span>
+              </div>
+              <div class="product-footer">
+                <span class="product-price">₹180<small>/kg</small></span>
+                <button class="btn-add-cart" aria-label="Add Basmati Rice to cart"><i class="bi bi-cart-plus"></i></button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <article class="product-card" aria-label="Cold-Pressed Coconut Oil">
+            <div class="product-badge offer">20% Off</div>
+            <div class="product-img-wrap">
+              <div class="product-img-placeholder" aria-hidden="true"><i class="bi bi-droplet-half"></i></div>
+            </div>
+            <div class="product-body">
+              <span class="product-category">Oils</span>
+              <h3 class="product-name">Cold-Pressed Coconut Oil</h3>
+              <div class="product-rating" aria-label="4.7 out of 5 stars">
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-half" aria-hidden="true"></i>
+                <span>(4.7)</span>
+              </div>
+              <div class="product-footer">
+                <span class="product-price">₹320<small>/lt</small></span>
+                <button class="btn-add-cart" aria-label="Add Coconut Oil to cart"><i class="bi bi-cart-plus"></i></button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <article class="product-card" aria-label="Organic Turmeric">
+            <div class="product-img-wrap">
+              <div class="product-img-placeholder" aria-hidden="true"><i class="bi bi-stars"></i></div>
+            </div>
+            <div class="product-body">
+              <span class="product-category">Spices</span>
+              <h3 class="product-name">Organic Turmeric Powder</h3>
+              <div class="product-rating" aria-label="4.9 out of 5 stars">
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <span>(4.9)</span>
+              </div>
+              <div class="product-footer">
+                <span class="product-price">₹95<small>/250g</small></span>
+                <button class="btn-add-cart" aria-label="Add Turmeric to cart"><i class="bi bi-cart-plus"></i></button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <article class="product-card" aria-label="Farm Fresh Eggs">
+            <div class="product-badge">New</div>
+            <div class="product-img-wrap">
+              <div class="product-img-placeholder" aria-hidden="true"><i class="bi bi-egg-fried"></i></div>
+            </div>
+            <div class="product-body">
+              <span class="product-category">Dairy</span>
+              <h3 class="product-name">Farm Fresh Eggs (12 pc)</h3>
+              <div class="product-rating" aria-label="4.6 out of 5 stars">
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star" aria-hidden="true"></i>
+                <span>(4.6)</span>
+              </div>
+              <div class="product-footer">
+                <span class="product-price">₹120<small>/tray</small></span>
+                <button class="btn-add-cart" aria-label="Add Eggs to cart"><i class="bi bi-cart-plus"></i></button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+      </div>
+      <div class="text-center mt-5">
+        <a href="products.html" class="btn btn-primary-custom btn-lg">View All Products <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY CHOOSE US ========== -->
+  <section class="section-pad why-section" id="why" aria-labelledby="whyHeading">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5">
+          <span class="section-tag">Why FreshMart</span>
+          <h2 class="section-title" id="whyHeading">Quality You Can<br />Taste Every Day</h2>
+          <p class="section-subtitle text-start">We source directly from local farms and trusted suppliers to bring you produce that's fresher, safer and more affordable than the supermarket.</p>
+          <a href="about.html" class="btn btn-primary-custom mt-3">Our Story <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <div class="col-lg-7">
+          <div class="row g-4">
+            <div class="col-6">
+              <div class="why-card">
+                <div class="why-icon" aria-hidden="true"><i class="bi bi-patch-check-fill"></i></div>
+                <h3 class="why-title">100% Quality Assured</h3>
+                <p class="why-text">Every product is checked for freshness and quality before it reaches your hands.</p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="why-card why-card--accent">
+                <div class="why-icon" aria-hidden="true"><i class="bi bi-truck"></i></div>
+                <h3 class="why-title">Same-Day Delivery</h3>
+                <p class="why-text">Order before 2 PM and get your essentials delivered the very same day.</p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="why-card why-card--accent">
+                <div class="why-icon" aria-hidden="true"><i class="bi bi-shield-check"></i></div>
+                <h3 class="why-title">Safe &amp; Hygienic</h3>
+                <p class="why-text">Packaged with care under strict hygiene standards at every step.</p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="why-card">
+                <div class="why-icon" aria-hidden="true"><i class="bi bi-wallet2"></i></div>
+                <h3 class="why-title">Best Price Promise</h3>
+                <p class="why-text">We match or beat local market prices on all our essential products.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="section-pad bg-light-custom" id="testimonials" aria-labelledby="testHeading">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">Happy Families</span>
+        <h2 class="section-title" id="testHeading">What Our Customers Say</h2>
+      </div>
+      <div class="testimonial-slider mt-4" role="region" aria-label="Customer testimonials" id="testimonialSlider">
+
+        <div class="testimonial-slide active" role="group" aria-label="Testimonial 1 of 4">
+          <div class="testimonial-card">
+            <div class="testimonial-quote" aria-hidden="true"><i class="bi bi-quote"></i></div>
+            <p class="testimonial-text">"FreshMart has completely changed how I shop for groceries. The quality is outstanding and the delivery is always on time. Highly recommend to every family!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">PS</div>
+              <div>
+                <strong class="author-name">Priya Shankar</strong>
+                <span class="author-role">Regular Customer, Chennai</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-slide" role="group" aria-label="Testimonial 2 of 4">
+          <div class="testimonial-card">
+            <div class="testimonial-quote" aria-hidden="true"><i class="bi bi-quote"></i></div>
+            <p class="testimonial-text">"Best provision store in the area! The spices are so fresh and aromatic — nothing like what you get from big supermarkets. Love this place."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">RK</div>
+              <div>
+                <strong class="author-name">Raj Kumar</strong>
+                <span class="author-role">Chef &amp; Food Blogger</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-slide" role="group" aria-label="Testimonial 3 of 4">
+          <div class="testimonial-card">
+            <div class="testimonial-quote" aria-hidden="true"><i class="bi bi-quote"></i></div>
+            <p class="testimonial-text">"The same-day delivery is a game-changer for busy parents like me. And the prices! Way better than what you find at the mall. FreshMart for life."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">AM</div>
+              <div>
+                <strong class="author-name">Anitha Mohan</strong>
+                <span class="author-role">Mother of 3, Coimbatore</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-slide" role="group" aria-label="Testimonial 4 of 4">
+          <div class="testimonial-card">
+            <div class="testimonial-quote" aria-hidden="true"><i class="bi bi-quote"></i></div>
+            <p class="testimonial-text">"I've been shopping here for 5 years. The team knows my family's preferences and always goes out of their way. It's not just a store — it's a relationship."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">VR</div>
+              <div>
+                <strong class="author-name">Venkat Rajan</strong>
+                <span class="author-role">Loyal Customer, 5+ years</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Slider Controls -->
+      <div class="slider-controls text-center mt-4" role="group" aria-label="Testimonial navigation">
+        <button class="slider-dot active" aria-label="Go to testimonial 1" data-index="0"></button>
+        <button class="slider-dot" aria-label="Go to testimonial 2" data-index="1"></button>
+        <button class="slider-dot" aria-label="Go to testimonial 3" data-index="2"></button>
+        <button class="slider-dot" aria-label="Go to testimonial 4" data-index="3"></button>
+      </div>
+      <div class="slider-arrows text-center mt-3">
+        <button class="slider-btn" id="sliderPrev" aria-label="Previous testimonial"><i class="bi bi-arrow-left" aria-hidden="true"></i></button>
+        <button class="slider-btn" id="sliderNext" aria-label="Next testimonial"><i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== NEWSLETTER STRIP ========== -->
+  <section class="newsletter-strip" aria-labelledby="newsletterHeading">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <h2 class="newsletter-title" id="newsletterHeading">Get Weekly Deals &amp; Offers</h2>
+          <p class="newsletter-subtitle">Join 12,000+ happy customers getting our freshest deals every Monday.</p>
+        </div>
+        <div class="col-lg-6">
+          <form class="newsletter-form" role="search" aria-label="Newsletter signup">
+            <div class="input-group">
+              <input type="email" class="form-control newsletter-input" placeholder="Your email address" aria-label="Email address" required />
+              <button class="btn btn-primary-custom" type="submit">Subscribe <i class="bi bi-send" aria-hidden="true"></i></button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="row g-5 footer-top">
+
+        <!-- Brand Column -->
+        <div class="col-lg-4">
+          <a class="footer-brand" href="index.html">
+            <span class="brand-icon" aria-hidden="true"><i class="bi bi-basket2-fill"></i></span>
+            <span class="brand-text">Fresh<span class="brand-accent">Mart</span></span>
+          </a>
+          <p class="footer-about">Your trusted neighbourhood provision store since 2014. We believe fresh food is the foundation of a healthy, happy family.</p>
+          <div class="footer-social" aria-label="Social media links">
+            <a href="#" class="social-link" aria-label="Follow us on Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a href="#" class="social-link" aria-label="Follow us on Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="#" class="social-link" aria-label="Follow us on WhatsApp"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+            <a href="#" class="social-link" aria-label="Follow us on YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-6 col-lg-2">
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="offers.html">Offers</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Categories -->
+        <div class="col-6 col-lg-2">
+          <h3 class="footer-heading">Categories</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="products.html?category=fruits">Fruits &amp; Veggies</a></li>
+            <li><a href="products.html?category=dairy">Dairy &amp; Eggs</a></li>
+            <li><a href="products.html?category=grains">Grains &amp; Pulses</a></li>
+            <li><a href="products.html?category=spices">Spices &amp; Sauces</a></li>
+            <li><a href="products.html?category=snacks">Snacks</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-lg-4">
+          <h3 class="footer-heading">Get In Touch</h3>
+          <address class="footer-contact">
+            <p><i class="bi bi-geo-alt-fill" aria-hidden="true"></i> 42, Market Street, RS Puram, Coimbatore – 641002</p>
+            <p><i class="bi bi-telephone-fill" aria-hidden="true"></i> <a href="tel:+914221234567">+91 422 123 4567</a></p>
+            <p><i class="bi bi-whatsapp" aria-hidden="true"></i> <a href="https://wa.me/919876543210" rel="noopener">+91 98765 43210</a></p>
+            <p><i class="bi bi-envelope-fill" aria-hidden="true"></i> <a href="mailto:hello@freshmart.in">hello@freshmart.in</a></p>
+            <p><i class="bi bi-clock-fill" aria-hidden="true"></i> Mon–Sat: 7 AM – 9 PM</p>
+          </address>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; <span id="currentYear"></span> FreshMart. All rights reserved. Built with <i class="bi bi-heart-fill" aria-hidden="true"></i> for fresh living.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Scroll back to top" title="Back to top">
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>
